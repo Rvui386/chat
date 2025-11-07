@@ -6,7 +6,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $word = htmlspecialchars($_POST['word']);
     $_SESSION['stored_word'] = $word; // Store it in the session
     // Redirect back to the form page
-    header("Location: index.html");
+    header("Location: index.php"); // Change to index.php
     exit();
 }
 ?>
