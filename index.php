@@ -13,10 +13,12 @@
     </form>
     <div id="storedWord">
         <?php
+        session_start(); // Start the session
         // Check if the stored word exists in the session
-        session_start();
         if (isset($_SESSION['stored_word'])) {
             echo "Message: " . htmlspecialchars($_SESSION['stored_word']);
+        } else {
+            echo "No word stored.";
         }
         ?>
     </div>
